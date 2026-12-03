@@ -171,3 +171,8 @@ export function setPrimitive(
 export function getPrimitive(map: AttrMap, key: string): AttrValue | undefined {
   return map[key];
 }
+
+/** How many keys are present in the map. */
+export function keyCount(map: AttrMap): number {
+  return Object.keys(map).length;
+}
