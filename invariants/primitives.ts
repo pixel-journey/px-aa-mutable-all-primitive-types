@@ -176,3 +176,8 @@ export function getPrimitive(map: AttrMap, key: string): AttrValue | undefined {
 export function keyCount(map: AttrMap): number {
   return Object.keys(map).length;
 }
+
+/** True when the attribute map has no keys. */
+export function isEmptyMap(map: AttrMap): boolean {
+  return keyCount(map) === 0;
+}
