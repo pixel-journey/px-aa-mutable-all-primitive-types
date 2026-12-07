@@ -181,3 +181,8 @@ export function keyCount(map: AttrMap): number {
 export function isEmptyMap(map: AttrMap): boolean {
   return keyCount(map) === 0;
 }
+
+/** True when the key is present. Does not check the value kind. */
+export function hasKey(map: AttrMap, key: string): boolean {
+  return Object.prototype.hasOwnProperty.call(map, key);
+}
